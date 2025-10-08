@@ -1,45 +1,66 @@
-# HR_Data_Analysis_DSL
+# HR Data Analysis using Python (2 Million Records)
 
-**Download Dataset**: https://www.kaggle.com/datasets/rohitgrewal/hr-data-mnc/data
+## 📊 Project Overview  
+This project performs an end-to-end **HR data analysis** using **Python** on a dataset containing **2 million employee records** from a multinational corporation (MNC).  
+The analysis provides actionable insights into **workforce distribution, salary trends, performance, and attrition** — essential for HR professionals and data analysts.
 
-In this project, we have analysed the big dataset with Python.
+---
 
-This dataset contains HR information for employees of a multinational corporation (MNC). It includes 2 Million (20 Lakhs) employee records with details about personal identifiers, job-related attributes, performance, employment status, and salary information.
+## 📂 Dataset  
+**Source:** [Kaggle – HR Data MNC](https://www.kaggle.com/datasets/rohitgrewal/hr-data-mnc/data)  
+**Format:** CSV file (~2M rows)
 
-The dataset can be used for HR analytics, including workforce distribution, attrition analysis, salary trends, and performance evaluation.
+### 🧾 Main Columns
+| Column | Description |
+|--------|--------------|
+| `Employee_ID` | Unique employee identifier |
+| `Full_Name` | Employee’s full name |
+| `Department` | Department (IT, HR, Marketing, etc.) |
+| `Job_Title` | Designation or role |
+| `Hire_Date` | Date of joining |
+| `Location` | City / Country of employment |
+| `Performance_Rating` | Numeric performance score |
+| `Experience_Years` | Total professional experience |
+| `Status` | Employment status (Active, Resigned, Terminated, Retired) |
+| `Work_Mode` | On-site, Remote, or Hybrid |
+| `Salary_INR` | Annual salary (in INR) |
 
-This data is available as a CSV file. We are going to analyze this data set using the Pandas.
+---
 
-This analyse will be helpful for those working in HR domain.
+## 🧮 Analysis Questions Answered  
+1. Distribution of Employee Status (Active, Resigned, Terminated, Retired)  
+2. Distribution of Work Modes (On-site, Remote, Hybrid)  
+3. Employee count per Department  
+4. Average Salary by Department  
+5. Job Title with Highest Average Salary  
+6. Salary by Department & Job Title  
+7. Resigned & Terminated Count per Department  
+8. Salary Variation with Years of Experience  
+9. Average Performance Rating by Department  
+10. Country with Highest Employee Concentration  
+11. Correlation between Performance Rating & Salary  
+12. Hiring Trend per Year  
+13. Salary Comparison – Remote vs. On-site Employees  
+14. Top 10 Highest Paid Employees per Department  
+15. Departments with Highest Attrition Rate (Resigned %)  
 
-There are multiple questions given that we answered with Python :
+---
 
-Q.1) What is the distribution of Employee Status (Active, Resigned, Retired, Terminated) ?
+## 🛠️ Technologies Used  
+- **Python 3**  
+- **Pandas** – Data cleaning & manipulation  
+- **NumPy** – Numerical computation  
+- **Matplotlib / Seaborn** – Data visualization  
+- **Jupyter Notebook** – Analysis environment  
 
-Q.2) What is the distribution of work modes (On-site, Remote) ?
+---
 
-Q.3) How many employees are there in each department ?
+## 📈 Key Insights & Applications  
+- Identify **departments with high attrition** and plan retention strategies  
+- Compare **salary differences** between remote and on-site roles  
+- Analyze **performance vs. compensation correlation**  
+- Discover **hiring trends and salary progression** over time  
 
-Q.4) What is the average salary by Department ?
+---
 
-Q.5) Which job title has the highest average salary ?
 
-Q.6) What is the average salary in different Departments based on Job Title ?
-
-Q.7) How many employees Resigned & Terminated in each department ?
-
-Q.8) How does salary vary with years of experience ?
-
-Q.9) What is the average performance rating by department ?
-
-Q.10) Which Country have the highest concentration of employees ?
-
-Q.11) Is there a correlation between performance rating and salary ?
-
-Q.12) How has the number of hires changed over time (per year) ?
-
-Q.13) Compare salaries of Remote vs. On-site employees — is there a significant difference ?
-
-Q.14) Find the top 10 employees with the highest salary in each department.
-
-Q.15) Identify departments with the highest attrition rate (Resigned %).
